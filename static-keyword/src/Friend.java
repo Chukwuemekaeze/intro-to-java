@@ -7,4 +7,8 @@ class Friend {
         this.name = name;
         numOfFriends++;
     }
+
+    static void displayFriends() {
+        System.out.println("You have " + numOfFriends + " friends");
+    }
 }

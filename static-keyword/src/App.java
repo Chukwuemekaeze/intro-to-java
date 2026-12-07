@@ -3,8 +3,13 @@ public class App {
         Friend friend1 = new Friend("Spongebob");
         Friend friend2 = new Friend("Patrick");
         Friend friend3 = new Friend("Squidward");
+        Friend friend4 = new Friend("Sandy");
 
-        System.out.println(Friend.numOfFriends);
+        Friend.displayFriends();
         System.out.println(friend2.numOfFriends);
+
+        Math.pow(2, 3);
     }
 }
+
+    
